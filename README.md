@@ -1,4 +1,4 @@
-:::writing{variant="standard" id="62841"}
+
 # Square One – Chess Elo Prediction
 
 ## Task 1: Chess Player Rating Prediction
