@@ -11,6 +11,7 @@ This repository contains my solution for the IITG.ai Square One recruitment chal
 - Feature engineering using chess move sequences in SAN notation
 - TF-IDF text feature extraction
 - LightGBM regression models for predicting White and Black Elo ratings
+- Data trained separately by blending ridge into it.
 - Validation using Mean Absolute Error (MAE)
 
 ### Submission
